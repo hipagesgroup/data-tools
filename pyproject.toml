@@ -23,7 +23,7 @@ gspread = "^5.8.0"
 GitPython = "^3.1.31"
 stringcase = "^1.2.0"
 mysqlclient = "^2.2.4"
-pyarrow = "^16.1.0"
+pyarrow = ">=16.1,<27.0"
 fastparquet = "^2023.2.0"
 
 
